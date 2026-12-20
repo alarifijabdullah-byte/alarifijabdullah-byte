@@ -14,11 +14,13 @@ I combine HR and administrative experience with automation and AI: practical too
 
 **Solution:** one platform that runs each program end to end, from needs analysis to impact measurement. It pulls learner progress from Udemy Business, analyses feedback surveys, reminds me of what is due today, and gives management a live dashboard.
 
-| Today view | Feedback analysis |
-|---|---|
-| ![Today view](assets/td-home.png) | ![Feedback analysis](assets/td-feedback.png) |
+![Today](assets/td-home.png)
 
-<sub>Screenshots use synthetic data.</sub>
+| Courses & plan | Feedback |
+|---|---|
+| ![Courses and plan](assets/td-courses.png) | ![Feedback](assets/td-feedback.png) |
+
+<sub>Screens shown in English with synthetic data.</sub>
 
 #### Other work
 
