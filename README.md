@@ -21,7 +21,7 @@ Each project has a short film in the portfolio. Click an image to open it.
 
 ### Skills
 
-HR operations (Qiwa, Mudad, Muqeem, GOSI) · Training & development · Reporting · Process automation (n8n, Make.com) · AI agents (Claude Code, Codex) · Arabic and English web interfaces
+HR operations (Qiwa, Mudad, Muqeem, GOSI) · Training & development · Reporting · Process automation (n8n, Make.com) · AI agents (Claude Code, Codex) · GitHub · Arabic and English web interfaces
 
 **Also built:** tender-tracking apps · AI video and visual content
 
